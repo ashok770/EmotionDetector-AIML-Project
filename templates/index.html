@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Detector - Intelligent Text Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>Emotion Detector</h1>
+            </div>
+            <p class="subtitle">Intelligent Text Analysis with Empathetic Responses</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Section -->
+            <div class="input-section">
+                <div class="input-container">
+                    <label for="text-input" class="input-label">
+                        <i class="fas fa-comment-dots"></i>
+                        Share your thoughts...
+                    </label>
+                    <textarea 
+                        id="text-input" 
+                        class="text-input" 
+                        placeholder="Type or paste your text here to analyze emotions..."
+                        rows="4"
+                    ></textarea>
+                    <div class="input-actions">
+                        <button id="analyze-btn" class="analyze-btn">
+                            <i class="fas fa-magic"></i>
+                            Analyze Emotions
+                        </button>
+                        <button id="clear-btn" class="clear-btn">
+                            <i class="fas fa-eraser"></i>
+                            Clear
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results-section" class="results-section hidden">
+                <div class="results-header">
+                    <h2><i class="fas fa-chart-pie"></i> Analysis Results</h2>
+                </div>
+                
+                <!-- Emotion Display -->
+                <div class="emotion-display">
+                    <div class="primary-emotion">
+                        <div class="emotion-icon">
+                            <i id="emotion-icon" class="fas fa-smile"></i>
+                        </div>
+                        <div class="emotion-info">
+                            <h3 id="emotion-label">Detected Emotion</h3>
+                            <p id="emotion-confidence">Confidence: 0%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emotion Breakdown -->
+                <div class="emotion-breakdown">
+                    <h3>Emotion Breakdown</h3>
+                    <div class="emotion-bars">
+                        <div class="emotion-bar">
+                            <span class="emotion-name">Joy</span>
+                            <div class="bar-container">
+                                <div class="bar" data-emotion="joy" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                        <div class="emotion-bar">
+                            <span class="emotion-name">Sadness</span>
+                            <div class="bar-container">
+                                <div class="bar" data-emotion="sadness" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                        <div class="emotion-bar">
+                            <span class="emotion-name">Anger</span>
+                            <div class="bar-container">
+                                <div class="bar" data-emotion="anger" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                        <div class="emotion-bar">
+                            <span class="emotion-name">Fear</span>
+                            <div class="bar-container">
+                                <div class="bar" data-emotion="fear" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                        <div class="emotion-bar">
+                            <span class="emotion-name">Surprise</span>
+                            <div class="bar-container">
+                                <div class="bar" data-emotion="surprise" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                        <div class="emotion-bar">
+                            <span class="emotion-name">Disgust</span>
+                            <div class="bar-container">
+                                <div class="bar" data-emotion="disgust" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                        <div class="emotion-bar">
+                            <span class="emotion-name">Neutral</span>
+                            <div class="bar-container">
+                                <div class="bar" data-emotion="neutral" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Intelligent Response -->
+                <div class="intelligent-response">
+                    <h3><i class="fas fa-lightbulb"></i> Intelligent Response</h3>
+                    <div class="response-content">
+                        <div class="response-text" id="response-text">
+                            <p>Your personalized response will appear here...</p>
+                        </div>
+                        <div class="response-actions">
+                            <button class="copy-btn" id="copy-response">
+                                <i class="fas fa-copy"></i>
+                                Copy Response
+                            </button>
+                            <button class="new-response-btn" id="new-response">
+                                <i class="fas fa-sync-alt"></i>
+                                Generate New Response
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading Section -->
+            <div id="loading-section" class="loading-section hidden">
+                <div class="loading-spinner">
+                    <i class="fas fa-brain fa-spin"></i>
+                </div>
+                <p>Analyzing your emotions...</p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Emotion Detector. Built with ❤️ for empathetic AI interactions.</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html> 

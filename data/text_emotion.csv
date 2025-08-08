@@ -1,0 +1,201 @@
+tweet_id,sentiment,author,content
+1,joy,alice,I'm so happy and excited about today! Everything is going perfectly.
+2,joy,bob,This is absolutely wonderful! I feel amazing and grateful for this moment.
+3,joy,charlie,What a fantastic day! I'm thrilled and overjoyed with happiness.
+4,joy,dana,This makes me so happy! I'm delighted and cheerful about everything.
+5,joy,edward,I'm feeling great and wonderful! This is such a beautiful experience.
+6,sadness,frank,I feel so sad and lonely today. Everything seems hopeless.
+7,sadness,grace,I'm really depressed and miserable. Life feels so empty right now.
+8,sadness,henry,I miss you so much. I'm heartbroken and devastated.
+9,sadness,isabella,I feel so down and blue. Nothing brings me joy anymore.
+10,sadness,jack,I'm crying and feeling so sorrowful. This pain is unbearable.
+11,anger,kate,I'm so angry and furious about this! This makes me rage.
+12,anger,liam,I hate this situation! I'm irritated and frustrated beyond belief.
+13,anger,mia,I'm absolutely livid and outraged! This is completely unacceptable.
+14,anger,noah,I'm seething with anger! This makes me so mad and furious.
+15,anger,olivia,I'm boiling with rage! I can't believe this is happening.
+16,fear,paul,I'm scared and terrified. I don't know what to do.
+17,fear,quinn,I'm so afraid and worried about the future. This is frightening.
+18,fear,rachel,I feel anxious and nervous. I'm panicked about what might happen.
+19,fear,sam,I'm terrified and horrified. This is my worst nightmare.
+20,fear,tina,I'm so fearful and apprehensive. Everything seems dangerous.
+21,surprise,uma,WOW! I'm completely shocked and astonished by this!
+22,surprise,victor,This is incredible and amazing! I'm stunned and bewildered.
+23,surprise,wendy,OMG! I'm flabbergasted and thunderstruck by this news!
+24,surprise,xavier,This is mind-blowing! I'm absolutely astounded!
+25,surprise,yara,Incredible! I'm gobsmacked and dumbfounded by this!
+26,disgust,zara,This is disgusting and revolting! I feel sick to my stomach.
+27,disgust,adam,This is vile and repulsive! I'm absolutely appalled.
+28,disgust,beth,This is nauseating and sickening! I can't stand it.
+29,disgust,carl,This is filthy and contaminated! It's absolutely gross.
+30,disgust,diana,This is putrid and foul! I'm completely disgusted.
+31,love,eric,I love you so much! You're my everything and my heart.
+32,love,fiona,I adore you completely! You're my beloved and precious.
+33,love,george,I'm in love with you! You're my darling and sweetheart.
+34,love,helen,I cherish you deeply! You're my soulmate and partner.
+35,love,ian,I treasure our love! You're my heart and soul forever.
+36,neutral,jane,The weather is cloudy today. It's just another regular day.
+37,neutral,kevin,I went to the store to buy groceries. Nothing special happened.
+38,neutral,lisa,The meeting was scheduled for 3 PM. It was quite ordinary.
+39,neutral,mike,I read a book about history. It was informative and factual.
+40,neutral,nina,The traffic was normal today. It was a typical commute.
+41,joy,oscar,I'm overjoyed and ecstatic! This is the best day ever!
+42,joy,penny,I'm elated and jubilant! Everything is perfect and wonderful!
+43,joy,quinn,I'm thrilled and delighted! This brings me so much happiness!
+44,joy,ryan,I'm cheerful and merry! I feel so positive and optimistic!
+45,joy,sarah,I'm gleeful and upbeat! This is absolutely fantastic!
+46,sadness,tom,I'm devastated and crushed. My heart is broken and I'm in despair.
+47,sadness,una,I'm forlorn and dejected. I feel so hopeless and defeated.
+48,sadness,vince,I'm weeping and mourning. The grief is overwhelming.
+49,sadness,willa,I'm crestfallen and disheartened. Everything seems bleak.
+50,sadness,xander,I'm miserable and wretched. I can't find any joy.
+51,anger,yara,I'm enraged and incensed! This makes me absolutely furious!
+52,anger,zack,I'm fuming and steaming! I'm so mad I could explode!
+53,anger,amy,I'm wrathful and hostile! This is completely unacceptable!
+54,anger,ben,I'm irate and livid! I'm so angry I can't think straight!
+55,anger,cara,I'm boiling and seething! This injustice makes me rage!
+56,fear,dave,I'm petrified and horrified! I'm so scared I can't move!
+57,fear,ella,I'm panicked and alarmed! I'm terrified of what might happen!
+58,fear,frank,I'm anxious and distressed! I'm so worried about everything!
+59,fear,gina,I'm frightened and intimidated! This is absolutely terrifying!
+60,fear,harry,I'm scared and uneasy! I feel so vulnerable and exposed!
+61,surprise,iris,AMAZING! I'm completely thunderstruck and flabbergasted!
+62,surprise,jake,INCREDIBLE! I'm absolutely gobsmacked and dumbfounded!
+63,surprise,kelly,UNBELIEVABLE! I'm stunned and bewildered by this!
+64,surprise,leo,EXTRAORDINARY! I'm completely astounded and amazed!
+65,surprise,maya,PHENOMENAL! I'm absolutely flabbergasted and shocked!
+66,disgust,nick,REVOLTING! This is absolutely disgusting and sickening!
+67,disgust,olga,VILE! This is completely repulsive and nauseating!
+68,disgust,pete,GROSS! This is absolutely filthy and contaminated!
+69,disgust,quinn,REPUGNANT! This is completely abhorrent and loathsome!
+70,disgust,rose,FOUL! This is absolutely putrid and offensive!
+71,love,steve,I'm passionately in love with you! You're my everything!
+72,love,tara,I adore you with all my heart! You're my precious beloved!
+73,love,umar,I love you unconditionally! You're my soulmate and partner!
+74,love,vicky,I cherish you completely! You're my darling and sweetheart!
+75,love,wade,I treasure our love deeply! You're my heart and soul!
+76,neutral,xena,The temperature is 72 degrees. It's a moderate day.
+77,neutral,york,The meeting lasted one hour. It was quite standard.
+78,neutral,zoe,The book had 300 pages. It was an average length.
+79,neutral,alan,The drive took 20 minutes. It was a normal commute.
+80,neutral,beth,The store was open from 9 to 5. Regular business hours.
+81,joy,carl,I'm absolutely delighted and thrilled! This is spectacular!
+82,joy,dana,I'm overjoyed and ecstatic! Everything is magnificent!
+83,joy,eric,I'm jubilant and elated! This is absolutely wonderful!
+84,joy,faye,I'm cheerful and merry! I feel so positive and happy!
+85,joy,gary,I'm gleeful and upbeat! This is absolutely fantastic!
+86,sadness,helen,I'm completely devastated and heartbroken. I'm in total despair.
+87,sadness,ivan,I'm utterly miserable and wretched. Everything is hopeless.
+88,sadness,jill,I'm deeply sorrowful and mournful. The pain is unbearable.
+89,sadness,kate,I'm completely forlorn and dejected. I feel so defeated.
+90,sadness,leon,I'm absolutely crushed and broken. I can't find any hope.
+91,anger,maya,I'm absolutely furious and enraged! This makes me rage!
+92,anger,nick,I'm completely livid and incensed! I'm so mad I could explode!
+93,anger,olga,I'm utterly wrathful and hostile! This is unacceptable!
+94,anger,pete,I'm absolutely irate and fuming! I'm so angry I can't think!
+95,anger,quinn,I'm completely boiling and seething! This injustice enrages me!
+96,fear,rose,I'm absolutely terrified and petrified! I'm so scared I can't move!
+97,fear,steve,I'm completely panicked and alarmed! I'm terrified!
+98,fear,tara,I'm utterly anxious and distressed! I'm so worried!
+99,fear,umar,I'm absolutely frightened and intimidated! This is terrifying!
+100,fear,vicky,I'm completely scared and uneasy! I feel so vulnerable!
+101,joy,alex,I'm really happy about the good news today!
+102,joy,blake,This makes me feel wonderful and grateful!
+103,joy,casey,I'm so pleased with how things turned out!
+104,joy,drew,What a lovely and beautiful day this is!
+105,joy,emery,I'm feeling fantastic and excited!
+106,sadness,finley,I'm feeling quite down today.
+107,sadness,gray,I'm really disappointed about this.
+108,sadness,hayden,I feel lonely and sad right now.
+109,sadness,jordan,I'm feeling blue and melancholy.
+110,sadness,kendall,I'm really upset about what happened.
+111,anger,logan,I'm really annoyed with this situation.
+112,anger,morgan,I'm quite frustrated about this.
+113,anger,payton,I'm really irritated by this behavior.
+114,anger,quinn,I'm feeling quite angry about this.
+115,anger,riley,I'm really mad about what happened.
+116,fear,sage,I'm a bit worried about the future.
+117,fear,taylor,I'm feeling nervous about this.
+118,fear,val,I'm a little scared about what might happen.
+119,fear,winter,I'm feeling anxious about this situation.
+120,fear,xander,I'm concerned about what could go wrong.
+121,surprise,zen,I'm quite surprised by this news!
+122,surprise,ash,I'm really shocked about this!
+123,surprise,beau,I'm amazed by what just happened!
+124,surprise,claude,I'm stunned by this revelation!
+125,surprise,dale,I'm really astonished by this!
+126,disgust,ellis,I'm really grossed out by this.
+127,disgust,francis,I'm quite disgusted by this behavior.
+128,disgust,gene,I'm really appalled by this.
+129,disgust,hollis,I'm quite repulsed by this.
+130,disgust,indigo,I'm really sickened by this.
+131,love,jules,I really care about you deeply.
+132,love,kelly,I'm fond of spending time with you.
+133,love,leslie,I really appreciate your presence.
+134,love,morgan,I'm grateful for our friendship.
+135,love,nat,I really value our relationship.
+136,neutral,pat,The weather is nice today.
+137,neutral,quinn,The meeting went as expected.
+138,neutral,robin,The food was okay nothing special.
+139,neutral,sam,The movie was average with typical plot.
+140,neutral,taylor,The book was informative and factual.
+141,joy,val,I'm feeling good about this!
+142,joy,winter,I'm quite pleased with the results.
+143,joy,xander,I'm happy with how things worked out.
+144,joy,yuki,I'm feeling positive about the future.
+145,joy,zara,I'm glad this happened.
+146,sadness,ace,I'm feeling a bit low today.
+147,sadness,blake,I'm not feeling great right now.
+148,sadness,casey,I'm a bit disappointed about this.
+149,sadness,drew,I'm feeling somewhat down.
+150,sadness,emery,I'm not in the best mood today.
+151,anger,finley,I'm a bit annoyed about this.
+152,anger,gray,I'm feeling frustrated with this.
+153,anger,hayden,I'm quite irritated by this.
+154,anger,jordan,I'm a bit angry about what happened.
+155,anger,kendall,I'm feeling mad about this situation.
+156,fear,logan,I'm a little worried about this.
+157,fear,morgan,I'm feeling somewhat anxious.
+158,fear,payton,I'm a bit concerned about the future.
+159,fear,quinn,I'm feeling nervous about this.
+160,fear,riley,I'm a little scared about what might happen.
+161,surprise,sage,I'm quite surprised by this!
+162,surprise,taylor,I'm really shocked about this news!
+163,surprise,val,I'm amazed by what happened!
+164,surprise,winter,I'm stunned by this revelation!
+165,surprise,xander,I'm really astonished by this!
+166,disgust,zen,I'm quite disgusted by this.
+167,disgust,ash,I'm really grossed out by this.
+168,disgust,beau,I'm quite appalled by this behavior.
+169,disgust,claude,I'm really repulsed by this.
+170,disgust,dale,I'm quite sickened by this.
+171,love,ellis,I really like spending time with you.
+172,love,francis,I'm fond of our conversations.
+173,love,gene,I really appreciate your kindness.
+174,love,hollis,I'm grateful for your support.
+175,love,indigo,I really value our friendship.
+176,neutral,jules,The coffee was hot and fresh.
+177,neutral,kelly,The train arrived on time.
+178,neutral,leslie,The store had what I needed.
+179,neutral,morgan,The weather is partly cloudy.
+180,neutral,nat,The meeting started at 2 PM.
+181,joy,pat,I'm feeling wonderful today!
+182,joy,quinn,I'm really happy about this!
+183,joy,robin,I'm so pleased with the outcome!
+184,joy,sam,I'm feeling fantastic!
+185,joy,taylor,I'm really glad this happened!
+186,sadness,val,I'm feeling quite sad today.
+187,sadness,winter,I'm really down about this.
+188,sadness,xander,I'm feeling miserable right now.
+189,sadness,yuki,I'm really upset about what happened.
+190,sadness,zara,I'm feeling quite depressed.
+191,anger,ace,I'm really angry about this!
+192,anger,blake,I'm absolutely furious!
+193,anger,casey,I'm really mad about what happened!
+194,anger,drew,I'm feeling quite irritated.
+195,anger,emery,I'm really annoyed with this!
+196,fear,finley,I'm really scared about this.
+197,fear,gray,I'm feeling terrified right now.
+198,fear,hayden,I'm really worried about the future.
+199,fear,jordan,I'm feeling quite anxious.
+200,fear,kendall,I'm really nervous about this. 
